@@ -45,9 +45,7 @@ _如果你的 Plex.tv 账户使用了双因素认证，留空密码并使用令�
 |first-episode-season|`custom`|Always|在**季节**的第一集自动跳过，即 `S**E01` [见下方自定义选项](#valid-custom-values)|
 |first-safe-tags|`csv`||不会受到 first-episode-series 和 first-episode-season 选项影响（将被跳过）的标签。例如，在这些场景中，您仍然可以跳过片尾，同时允许片头播放，只需将“credits”添加到此选项中|
 |last-episode-series|`custom`|Watched|在**系列**的最后一集自动跳过 [见下方自定义选项](#valid-custom-values)|
-|last-episode-season|`custom`|Always|在**季节**的最后一集自动跳过 [见下方自定义选项
-
-](#valid-custom-values)|
+|last-episode-season|`custom`|Always|在**季节**的最后一集自动跳过 [见下方自定义选项](#valid-custom-values)|
 |last-safe-tags|`csv`||不会受到 last-episode-series 和 last-episode-season 选项影响（将被跳过）的标签。例如，在这些场景中，您仍然可以跳过片尾，同时允许片头播放，只需将“credits”添加到此选项中|
 |next|`bool`|False|如果媒体已经结束或跳过目标是媒体的结尾，跳过到下一个项目以避免“接下来播放”的界面|
 
